@@ -1,18 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A7C7E7,50:D8C4F0,100:FFB7C5&height=120&section=header" width="100%" alt="" />
+<a href="https://dilarabilisik.com.tr/"><img src="assets/hero.svg" width="100%" alt="Hi there, I'm Dilara! A spinning 3D cube, a turning flower and falling petals" /></a>
 
-<h1>
-<img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=48&duration=2500&pause=1000&color=B57EDC&center=true&vCenter=true&repeat=false&width=700&height=100&lines=Hi+there%2C+I'm+Dilara!+%E2%9C%A8" alt="Hi there, I'm Dilara! ✨" />
-</h1>
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&duration=3000&pause=900&color=9F7AEA&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%F0%9F%92%9C;Exploring+AI+that+works+offline+%F0%9F%A7%A9;Fueled+by+coffee+and+hackathons+%E2%98%95;Forever+curious%2C+still+learning+%F0%9F%8C%B1" alt="Software Engineering student, exploring offline AI, fueled by coffee and hackathons" />
 
 <br/>
 
+[![Website](https://img.shields.io/badge/Website-dilarabilisik.com.tr-FF9ECB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dilarabilisik.com.tr/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-A7C7E7?style=for-the-badge)](https://www.linkedin.com/in/dilara-bili%C5%9Fik/)
-[![Medium](https://img.shields.io/badge/Medium-Read_my_stories-D8C4F0?style=for-the-badge&logo=medium&logoColor=333333)](https://medium.com/@bilbildilara77)
-[![Email](https://img.shields.io/badge/Email-Say_hi-FFB7C5?style=for-the-badge&logo=gmail&logoColor=333333)](mailto:bilbildilara77@gmail.com)
+[![Medium](https://img.shields.io/badge/Medium-Read_my_stories-D8C4F0?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@bilbildilara77)
+[![Email](https://img.shields.io/badge/Email-Say_hi-FFB7C5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilbildilara77@gmail.com)
 
 ![Open to work](https://img.shields.io/badge/Open_to-Internships_%C2%B7_Jobs_%C2%B7_Collabs_%E2%9C%A8-B5EAD7?style=for-the-badge)
 
