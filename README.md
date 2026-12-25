@@ -1,19 +1,13 @@
 <div align="center">
 
-<a href="https://dilarabilisik.com.tr/"><img src="assets/hero.svg" width="100%" alt="Hi there, I'm Dilara! A spinning 3D cube, a turning flower and falling petals" /></a>
+<a href="https://dilarabilisik.com.tr/"><img src="assets/hero.svg" width="780" alt="Hi there, I'm Dilara! A small 3D room at night: a desk with code on the screen, a laptop full of stickers, a friendly robot, and my projects as books on the shelf." /></a>
 
-<br/><br/>
+[![Website](https://img.shields.io/badge/Website-dilarabilisik.com.tr-FF9ECB?style=flat-square&labelColor=34183F&logo=googlechrome&logoColor=FF9ECB)](https://dilarabilisik.com.tr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-let's_connect-A9D8F5?style=flat-square&labelColor=34183F)](https://www.linkedin.com/in/dilara-bili%C5%9Fik/)
+[![Medium](https://img.shields.io/badge/Medium-my_stories-C9B5FF?style=flat-square&labelColor=34183F&logo=medium&logoColor=C9B5FF)](https://medium.com/@bilbildilara77)
+[![Email](https://img.shields.io/badge/Email-say_hi-FFD3A8?style=flat-square&labelColor=34183F&logo=gmail&logoColor=FFD3A8)](mailto:bilbildilara77@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&duration=3000&pause=900&color=9F7AEA&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%F0%9F%92%9C;Exploring+AI+that+works+offline+%F0%9F%A7%A9;Fueled+by+coffee+and+hackathons+%E2%98%95;Forever+curious%2C+still+learning+%F0%9F%8C%B1" alt="Software Engineering student, exploring offline AI, fueled by coffee and hackathons" />
-
-<br/>
-
-[![Website](https://img.shields.io/badge/Website-dilarabilisik.com.tr-FF9ECB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dilarabilisik.com.tr/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-A7C7E7?style=for-the-badge)](https://www.linkedin.com/in/dilara-bili%C5%9Fik/)
-[![Medium](https://img.shields.io/badge/Medium-Read_my_stories-D8C4F0?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@bilbildilara77)
-[![Email](https://img.shields.io/badge/Email-Say_hi-FFB7C5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilbildilara77@gmail.com)
-
-![Open to work](https://img.shields.io/badge/Open_to-Internships_%C2%B7_Jobs_%C2%B7_Collabs_%E2%9C%A8-B5EAD7?style=for-the-badge)
+![Open to internships, jobs and collaborations](https://img.shields.io/badge/Open_to-internships_%C2%B7_jobs_%C2%B7_collabs_%E2%9C%A8-B5EAD7?style=flat-square&labelColor=34183F)
 
 </div>
 
@@ -84,23 +78,23 @@ A cozy collection of tools from my projects. Some are old friends, others I'm st
 
 A few little worlds I've helped bring to life, solo or with wonderful teammates. 🌼
 
-| Project | What it's all about |
-| :-- | :-- |
-| 📚 [**Yetiş**](https://github.com/dildasoftware/yetis) | Helps middle schoolers catch up on missed lessons, with teacher-approved content · [live demo](https://yetis-juri.vercel.app/) |
-| 🚑 [**Offline First-Aid Assistant**](https://github.com/dildasoftware/afet-ani-cevrimdisi-ilk-yardim) | Source-checked first-aid answers in Turkish, even when the internet is down (RAG + Foundry Local) |
-| 🚛 [**LoadIQ**](https://github.com/dildasoftware/LoadIQ-LojistikOptimizasyonTeknofest26) | Smarter trucking routes with AI, built with team NASİP for TEKNOFEST 2026 |
-| 🕰️ [**Lost & Found Museum**](https://github.com/dildasoftware/lost-and-found-muzesi) | A 3D museum in your browser for the everyday objects we quietly said goodbye to · [visit](https://lost-and-found-muzesi.amplify.app) |
-| 🔧 [**RepairTwin AI**](https://github.com/dildasoftware/RepairTwin) | Keeps repair-shop jobs on track, with a C# desktop app and local AI summaries |
-| 🦉 [**CodeReview AI**](https://github.com/dildasoftware/AI-Powered-Code-Review-Assistant) | A friendly code reviewer that nudges you with questions instead of just handing you answers |
+<p align="center">
+<a href="https://github.com/dildasoftware/yetis"><img src="assets/card-yetis.svg" width="385" alt="Yetiş: teacher-approved catch-up lessons for missed classes" /></a>
+<a href="https://github.com/dildasoftware/afet-ani-cevrimdisi-ilk-yardim"><img src="assets/card-first-aid.svg" width="385" alt="First-Aid Assistant: first-aid answers in Turkish, even when the internet is down" /></a>
+<a href="https://github.com/dildasoftware/LoadIQ-LojistikOptimizasyonTeknofest26"><img src="assets/card-loadiq.svg" width="385" alt="LoadIQ: smarter trucking routes with AI, built with team NASİP for TEKNOFEST 2026" /></a>
+<a href="https://github.com/dildasoftware/lost-and-found-muzesi"><img src="assets/card-museum.svg" width="385" alt="Lost &amp; Found: a 3D museum of everyday things we quietly said goodbye to" /></a>
+<a href="https://github.com/dildasoftware/RepairTwin"><img src="assets/card-repairtwin.svg" width="385" alt="RepairTwin AI: keeps repair-shop jobs on track, with short local AI summaries" /></a>
+<a href="https://github.com/dildasoftware/AI-Powered-Code-Review-Assistant"><img src="assets/card-codereview.svg" width="385" alt="CodeReview AI: a friendly reviewer that nudges you with questions, not answers" /></a>
+</p>
+
+<p align="center"><sub>Tap a card to open its repo · See them live: <a href="https://yetis-juri.vercel.app/">Yetiş</a> · <a href="https://lost-and-found-muzesi.amplify.app">Lost &amp; Found</a></sub></p>
 
 ---
 
 <div align="center">
 
-### Let's build something cool together! 💜
+<img src="assets/footer.svg" width="780" alt="Let's build something cool together!" />
 
-☕ + 💻 + good teammates = a lovely day ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:D8C4F0,100:A7C7E7&height=100&section=footer" width="100%" alt="" />
+<sub>☕ + 💻 + good teammates = a lovely day ✨</sub>
 
 </div>
