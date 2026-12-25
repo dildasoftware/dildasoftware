@@ -79,10 +79,12 @@ A cozy collection of tools from my projects. Some are old friends, others I'm st
 A few little worlds I've helped bring to life, solo or with wonderful teammates. 🌼
 
 <p align="center">
+<a href="https://github.com/dildasoftware/rag-dedektifi"><img src="assets/card-dedektif.svg" width="385" alt="RAG Dedektifi: an AI agent, still growing, that investigates why Turkish search misses the right answer" /></a>
 <a href="https://github.com/dildasoftware/yetis"><img src="assets/card-yetis.svg" width="385" alt="Yetiş: teacher-approved catch-up lessons for missed classes" /></a>
 <a href="https://github.com/dildasoftware/afet-ani-cevrimdisi-ilk-yardim"><img src="assets/card-first-aid.svg" width="385" alt="First-Aid Assistant: first-aid answers in Turkish, even when the internet is down" /></a>
 <a href="https://github.com/dildasoftware/LoadIQ-LojistikOptimizasyonTeknofest26"><img src="assets/card-loadiq.svg" width="385" alt="LoadIQ: smarter trucking routes with AI, built with team NASİP for TEKNOFEST 2026" /></a>
 <a href="https://github.com/dildasoftware/lost-and-found-muzesi"><img src="assets/card-museum.svg" width="385" alt="Lost &amp; Found: a 3D museum of everyday things we quietly said goodbye to" /></a>
+<a href="https://github.com/dildasoftware/matrix"><img src="assets/card-matrix.svg" width="385" alt="Matrix FI: learning about money and savings through little games, made at AgeSA CodeNight" /></a>
 <a href="https://github.com/dildasoftware/RepairTwin"><img src="assets/card-repairtwin.svg" width="385" alt="RepairTwin AI: keeps repair-shop jobs on track, with short local AI summaries" /></a>
 <a href="https://github.com/dildasoftware/AI-Powered-Code-Review-Assistant"><img src="assets/card-codereview.svg" width="385" alt="CodeReview AI: a friendly reviewer that nudges you with questions, not answers" /></a>
 </p>
